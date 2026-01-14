@@ -28,7 +28,7 @@ export type { CacheItem, Cache };
  * Реализация кэша с поддержкой TTL (Time To Live)
  * T — тип данных, которые будут храниться
  */
-class SimpleCache<T> implements Cache<T> {
+export class SimpleCache<T> implements Cache<T> {
   private items: Map<string, CacheItem<T>> = new Map();
   private defaultTTL: number;
 
@@ -138,4 +138,3 @@ values(): T[] {
 }
 }
 
-export type { SimpleCache };

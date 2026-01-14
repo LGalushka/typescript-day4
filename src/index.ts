@@ -1,1 +1,1 @@
-console.log("Hello TS");
+import "./cache-example.js"
