@@ -1,1 +1,1 @@
-import "./cache-example.js"
+import "./fetcher.js"
